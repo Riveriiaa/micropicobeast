@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.pyc
+wlan_settings.py
+*.csv
+*.json
+.env
